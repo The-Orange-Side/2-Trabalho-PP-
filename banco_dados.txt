@@ -1,0 +1,2 @@
+Fulano;77777777;Rua D;UFF
+Beltrano;88889999;Rua C;Infância
